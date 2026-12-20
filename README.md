@@ -1,16 +1,20 @@
-## Hi there 👋
+# Sup, I'm BlueRiver35
 
-<!--
-**BlueRiver35/BlueRiver35** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Danish native, Bulgarian speaker
 
-Here are some ideas to get you started:
+**Which languages do you speak?**
+Conversational Slovak.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Any fun fact?**
+I learned Git before I learned HTML.
+
+**What are you interested in?**
+Mostly APIs and CSS.
+
+**What do you do?**
+I'm a DevOps engineer. I break things, then fix them. Based in Quebec City Canada.
+
+**What do you work with?**
+`Python & Django` · `SQL` · `HTML & CSS` · `C#` · `Go & Docker` · `Julia` · `Python, Go & Rust`.
+
+_Thanks for stopping by!_
